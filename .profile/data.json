@@ -1,5 +1,5 @@
 {
- "key": "de2ac821",
+ "key": "23028ccb",
  "stars": 0,
  "contributions": 15,
  "repos": 1,
@@ -84,9 +84,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
